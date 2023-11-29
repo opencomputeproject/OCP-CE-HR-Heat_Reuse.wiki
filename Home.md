@@ -22,11 +22,6 @@ This Project is open to the public and we welcome all those who would like to be
 
 * [Steve Mills](mailto:steve.mills@ocproject.net) (Meta)
 
-### Project Leads
-
-* [Don Mitchell](mailto:don.mitchell@ocproject.net) (Victaulic)
-* [Sean Sivapalan](mailto:sean.sivapalan@ocproject.net) (Meta)
-
 ### Sub-project Leads
 
 Main Sub-project Leads email address: <heatreuseleads@ocproject.net>
@@ -107,9 +102,7 @@ Expertise: Understanding of regulation bodies and how they are structured; the t
 
 ## Calendar
 
-Check here when are our next calls and what are they going to be about:
-
-<https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing>
+Check here when are our next calls and what are they going to be about: <https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing>
 
 Here you have as well a google calendar with the next calls to download the invites: <https://www.opencompute.org/projects/heat-reuse>
 
@@ -119,31 +112,31 @@ Subscribe here to get reminders and be up-to-date with our latest news: <https:/
 
 * HEAT REUSE 101 ARTICLE - [final version](https://www.opencompute.org/documents/20230623-data-centers-heatreuse-101-3-2-docx-pdf)
 * HEAT REUSE PROJECTS MAP - [final version](https://www.google.com/maps/d/edit?hl=en&hl=en&mid=1bTp4Ugy7FGwfPadNlmfZpYwGY5Z5B7o&ll=28.87172622901383%2C-40.21607810348212&z=3)
-* WHITE PAPER GUIDANCES FOR HEAT REUSE - [preliminary version **input and comments are welcome**](https://docs.google.com/document/d/1N0P8g1-nrhX4sNvbpcHIBIIsZhNg98A2/edit)
+* WHITE PAPER GUIDANCES FOR HEAT REUSE - [preliminary version *input and comments are welcome*](https://docs.google.com/document/d/1N0P8g1-nrhX4sNvbpcHIBIIsZhNg98A2/edit)
 
 ### GUEST PRESENTATIONS
 
-* 2021 10 05 Cloud &amp; Heat - <https://drive.google.com/file/d/1TLUX1hSPj80qSw-4hZR6Dxm1r8ixuHfK/view?usp=sharing>
-* 2021 11 23 Green Mountain - <https://drive.google.com/file/d/1eTAkymFu6h2DGAT92Rlz_M8ECTpQLZ0Y/view?usp=sharing>
-* 2021 12 02 LUMI - <https://drive.google.com/file/d/1MPJQPl9Xz79R5EgN2X3DWUQTBrJO5PZo/view?usp=sharing>
-* 2021 12 14 NREL - <https://drive.google.com/file/d/1W6hG85K4Oc6wiIk-MxPiFbGH9Q5tVp2N/view?usp=sharing>
-* 2022 01 11 Vattenfall - <https://drive.google.com/file/d/1UTaO-42rAYpMBWFIHcxKLCyfHIKKuGRT/view?usp=sharing>
-* 2022 01 25 Carrier - <https://drive.google.com/file/d/1jQkdSvOtTphPQmzMhMk4IhB_bz6V0JBn/view?usp=sharing>
-* 2022 03 08 Telehouse - <https://drive.google.com/file/d/1Aisd3IeU79h__trNnpyJS5A9Ac6TN2sU/view?usp=sharing>
-* 2022 04 19 Blockheating - <https://drive.google.com/file/d/1D4T6v8YXHSDAI4TX_ye_2DQHmzDfvuzL/view?usp=sharing>
-* 2022 05 03 Danfoss - <https://drive.google.com/file/d/1CQe4nE79F0qCyf2ysbn633uy9Z6UdCtL/view?usp=sharing>
-* 2022 05 31 Stanford - <https://drive.google.com/file/d/10vktrFh8hY7JAuzhc045Htx1kSkJosFg/view?usp=sharing>
-* 2022 07 26 Qarnot - <https://drive.google.com/file/d/1F9vgCaqMT59rrE0L7dm9UnHdAKU5TQ2H/view?usp=sharing>
-* 2022 08 09 Intel - <https://drive.google.com/file/d/17DL6b2NgrMGCJfLqSSlQj3lzsJSoTVri/view?usp=sharing>
-* 2022 09 06 Arcadis + Tomorrow Water - <https://drive.google.com/file/d/1L29i71Mh2JWu-uxW4h0VEZUWKktCjX7j/view?usp=sharing>
-* 2022 11 01 Quantum Loophole - <https://www.youtube.com/watch?v=JrcaEGDKijU>
-* 2022 11 15 M&amp;M Carnot - <https://drive.google.com/file/d/16qeAJ_iZIo885M1RjSNqjTk-yF-7Zu7X/view?usp=sharing>
-* 2023 01 24 Sabey - <https://drive.google.com/file/d/1z_BgfxGrS1Ty9As4ntbrKpg6pr9Q2JdM/view?usp=share_link>
-* 2023 03 31 Data Center Dutch Association - <https://drive.google.com/file/d/15jQBP0C6Ma-LuMEpiXs5AvjXkSS1yA9S/view?usp=share_link>
-* 2023 04 04 Bytes2Heat, University of Stuttgart, DENEFF, IWN - <https://drive.google.com/file/d/10J9MoyqlKakgMNzyEtRfvaFs67DheSfM/view?usp=share_link>
-* 2023 05 02 2CRSi Heat Reuse - <https://drive.google.com/file/d/1QQeZit_gpsJy3Bpa1OBWuUY5av8JruJA/view?usp=share_link>
-* 2023 05 16 QScale Canada - <https://drive.google.com/file/d/10s_9k-P82SRxd3vn-czECIyhUInE38PL/view?usp=sharing>
-* 2023 07 11 DeepGreen - <https://drive.google.com/file/d/1Jx8lGXfOE_Oh634NMYPVJ3sE84wcQnb8/view?usp=drive_link>
+* [2021 10 05 Cloud &amp; Heat](https://drive.google.com/file/d/1TLUX1hSPj80qSw-4hZR6Dxm1r8ixuHfK/view?usp=sharing)
+* [2021 11 23 Green Mountain](https://drive.google.com/file/d/1eTAkymFu6h2DGAT92Rlz_M8ECTpQLZ0Y/view?usp=sharing)
+* [2021 12 02 LUMI](https://drive.google.com/file/d/1MPJQPl9Xz79R5EgN2X3DWUQTBrJO5PZo/view?usp=sharing)
+* [2021 12 14 NREL](https://drive.google.com/file/d/1W6hG85K4Oc6wiIk-MxPiFbGH9Q5tVp2N/view?usp=sharing)
+* [2022 01 11 Vattenfall](https://drive.google.com/file/d/1UTaO-42rAYpMBWFIHcxKLCyfHIKKuGRT/view?usp=sharing)
+* [2022 01 25 Carrier](https://drive.google.com/file/d/1jQkdSvOtTphPQmzMhMk4IhB_bz6V0JBn/view?usp=sharing)
+* [2022 03 08 Telehouse](https://drive.google.com/file/d/1Aisd3IeU79h__trNnpyJS5A9Ac6TN2sU/view?usp=sharing)
+* [2022 04 19 Blockheating](https://drive.google.com/file/d/1D4T6v8YXHSDAI4TX_ye_2DQHmzDfvuzL/view?usp=sharing)
+* [2022 05 03 Danfoss](https://drive.google.com/file/d/1CQe4nE79F0qCyf2ysbn633uy9Z6UdCtL/view?usp=sharing)
+* [2022 05 31 Stanford](https://drive.google.com/file/d/10vktrFh8hY7JAuzhc045Htx1kSkJosFg/view?usp=sharing)
+* [2022 07 26 Qarnot](https://drive.google.com/file/d/1F9vgCaqMT59rrE0L7dm9UnHdAKU5TQ2H/view?usp=sharing)
+* [2022 08 09 Intel](https://drive.google.com/file/d/17DL6b2NgrMGCJfLqSSlQj3lzsJSoTVri/view?usp=sharing)
+* [2022 09 06 Arcadis + Tomorrow Water](https://drive.google.com/file/d/1L29i71Mh2JWu-uxW4h0VEZUWKktCjX7j/view?usp=sharing)
+* [2022 11 01 Quantum Loophole](https://www.youtube.com/watch?v=JrcaEGDKijU)
+* [2022 11 15 M&amp;M Carnot](https://drive.google.com/file/d/16qeAJ_iZIo885M1RjSNqjTk-yF-7Zu7X/view?usp=sharing)
+* [2023 01 24 Sabey](https://drive.google.com/file/d/1z_BgfxGrS1Ty9As4ntbrKpg6pr9Q2JdM/view?usp=share_link)
+* [2023 03 31 Data Center Dutch Association](https://drive.google.com/file/d/15jQBP0C6Ma-LuMEpiXs5AvjXkSS1yA9S/view?usp=share_link)
+* [2023 04 04 Bytes2Heat, University of Stuttgart, DENEFF, IWN](https://drive.google.com/file/d/10J9MoyqlKakgMNzyEtRfvaFs67DheSfM/view?usp=share_link)
+* [2023 05 02 2CRSi Heat Reuse](https://drive.google.com/file/d/1QQeZit_gpsJy3Bpa1OBWuUY5av8JruJA/view?usp=share_link)
+* [2023 05 16 QScale Canada](https://drive.google.com/file/d/10s_9k-P82SRxd3vn-czECIyhUInE38PL/view?usp=sharing)
+* [2023 07 11 DeepGreen](https://drive.google.com/file/d/1Jx8lGXfOE_Oh634NMYPVJ3sE84wcQnb8/view?usp=drive_link)
 
 ## Get Involved
 
