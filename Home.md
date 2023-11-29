@@ -154,9 +154,7 @@ Subscribe here to get reminders and be up-to-date with our latest news: <https:/
 * TCO Analysis, monthly Thursdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 29th of June 2023
 * Policies around Heat Reuse, monthly Tuesdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 27th of June 2023
 
-Call-in info and source of truth @ <http://opencompute.org/projects/projects-calendar/>
-
-If there is ever a conflict between calendar invites, the OCP Project Calendar info on the website prevails. This call is open to the public.  
+Call-in info and source of truth @ <https://ocp-all.groups.io/g/OCP-CE-Heat-Reuse/calendar> *This call is open to the public*
 
 Please join the meetings from your computer, tablet or smartphone.
 <https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz09>
