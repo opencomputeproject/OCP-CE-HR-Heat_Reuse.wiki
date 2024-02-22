@@ -1,6 +1,5 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/dbcc28a81575505d3419365c3ad4ef7ab764ee2b.png" width="125" alt="CE - Heat Reuse project logo" />
 
-[[File:OCP-datacenter-v1-17a3x.png|right]]
 ==Welcome==
 
 Welcome to the OCP Heat Reuse Sub-Project. Efficient energy usage of data centers is a key global concern and tenant of Open Compute Project (OCP).
