@@ -234,7 +234,7 @@ If there is a cancellation, we will try our best to cancel >24hrs before the mee
 :- [https://www.youtube.com/watch?v=zsoHG7iSStw Feb 08, 2024]
 :- [https://www.youtube.com/watch?v=VPdtcV5lRu4 Feb 06, 2024]
 :- [https://www.youtube.com/watch?v=uAT2Bs72vrc Feb 01, 2024]
-:- [https://www.youtube.com/watch?v=8r1nvWseZOI Jan 16, 2024]
+:- Jan 16, 2024 : [https://www.youtube.com/watch?v=8r1nvWseZOI Recording] | [https://drive.google.com/file/d/1UXpsSDuVSX36_kyjmJZYshXOVapbGXo9/view?usp=sharing Slides]
 :- [https://www.youtube.com/watch?v=xPyly1wD_GM Jan 11, 2024]
 :- [https://www.youtube.com/watch?v=0PmpyeQu2Nc Jan 09, 2024]
 :- [https://www.youtube.com/watch?v=D5aYTXbpeys Jan 04, 2024]
