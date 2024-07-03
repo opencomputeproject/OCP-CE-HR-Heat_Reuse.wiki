@@ -36,40 +36,45 @@ Main Sub-project Leads email address: [mailto:heatreuseleads@ocproject.net heatr
 ===Subproject structure===
 
 ====MAIN SUBPROJECT CALL: Heat Reuse====
-Every 4 weeks, Tuesday 8-9 AM PT // 11-12 AM ET // 5-6 PM CET (see [https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing Calendar])
+3rd Tuesday of the month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET 
 
 :Guest presentations
 
-:Discussion and presentation of the workstreams' results
+:Discussion and presentation of the workstreams' results and future outcomes
 
 ====WORKSTREAMS:====
 
 =====Reference Designs=====
-Every 4 weeks, Thursdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 22nd of June 2023 (see [https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing Calendar])
+
+1st Thursday of the month:  8-9 AM PT // 11-12 AM ET // 5-6 PM CET. 
+
+latest version of the white paper -work in progress-: https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite=COWE-9AP#heading=h.gjdgxs 
 
 Work:
  
-:-How does a “heat recovery room” look like? 
+* How does a “heat recovery room” look like? 
 
-:-Definition of spacing, elements, basic parameters;
+* Definition of spacing, elements, basic parameters;
 
-:-Influence of size;
+* Influence of size;
 
-:-In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design;
+* In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design;
 
 Deliverables:
 
-:-Reference tools (tools for equipment dimensioning);
+* Reference tools (tools for equipment dimensioning);
 
-:-Tables with equipment to be employed; tables with parameters;
+* Tables with equipment to be employed; tables with parameters;
 
-:-Drawings; 
+* Drawings; 
 
 
 Expertise: MEP knowledge, in particular hydraulic systems and controls, technical drawing, technical dimensioning
 
+
 =====Heat Reuse Economics=====
-Every 4 weeks, Thursdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 29th of June 2023 (see [https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing Calendar])
+
+2nd Thursday of the month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET.
 
 Old name: TCO Analysis. 
 New name: Heat Reuse economics, a cost-benefit analysis (TCO+earnings)
@@ -77,64 +82,69 @@ New name: Heat Reuse economics, a cost-benefit analysis (TCO+earnings)
 
 Work: 
 
-:-Define how much does a baseline heat reuse project cost. Boundary: the data center exchange room.
+* Define how much does a baseline heat reuse project cost. Boundary: the data center exchange room.
 
-:-Define variables and parameters of influence, 
+* Define variables and parameters of influence, 
 
-:-Potential earnings
+* Potential earnings
 
-:-In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design
+* In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design
 
 Deliverables:
 
-:-model with the financials of heat reuse: 
+* model with the financials of heat reuse: 
 
-:-base case(s) definition / example case /parameters to consider / boundaries
+* base case(s) definition / example case /parameters to consider / boundaries
 
-:-Cost analysis of equipment
+* Cost analysis of equipment
 
-:-White paper with an analysis of the results
+* White paper with an analysis of the results
 
 
 
 Expertise: MEP knowledge, in particular hydraulic systems and controls, technical drawing, technical dimensioning
 
-
 (Necessary consideration of the results from other workstreams: Policies around heat reuse / Reference designs) 
 
+
 =====Policies around Heat Reuse=====
-Every 4 weeks, Tuesdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 27th of June 2023 (see [https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing Calendar])
 
-Latest version is online and accessible to everybody to make comments:
+1st Tuesday of each month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET.
 
-https://docs.google.com/document/d/1sdOciCpCuvdDlfRw3u9FFt8bwmWFYuhVUCnMpFzCdSo/edit
-FEEL FREE TO CONTRIBUTE WITH YOUR THOUGHTS! :)
+Whitepaper published:  https://www.opencompute.org/documents/2024-02-22-ocp-heatreuse-wp-policies-vfinal-docx-2-pdf 
 
 Work: 
 
-:-identify barriers, needed actions and highlight sample policies around the globe for heat reuse in data centers
+* identify barriers, needed actions and highlight sample policies around the globe for heat reuse in data centers
 
 Deliverables
 
 :Whitepaper:
 
-:-an introduction/summary which makes the case for reusing data center waste heat; 
+* an introduction/summary which makes the case for reusing data center waste heat; 
 
-:-a section which identifies key hurdles or barriers, general actions which governments can take, and 1-2 examples of good policies where they exist; and 
+* a section which identifies key hurdles or barriers, general actions which governments can take, and 1-2 examples of good policies where they exist; and 
 
-:-a final section on potential people or organizations to engage who are outside of the OCP with whom we might engage.  
+* a final section on potential people or organizations to engage who are outside of the OCP with whom we might engage.  
+
 
 Expertise: Understanding of regulation bodies and how they are structured; the timelines; the language; the hierarchical levels
 
 
 ==Calendar==
 
-Check here when are our next calls and what are they going to be about:
+:1st Tuesday of the month: HR Policies call
+:1st Thursday of the month: HR Reference Designs call
+:2nd Thursday of the month: HR Economics call
+:3rd Tuesday of the month: General HR call 
 
+[https://www.opencompute.org/projects/heat-reuse '''Here'''] are all the calls displayed in a Google Calendar, extracted regularly from https://ocp-all.groups.io/g/OCP-CE-Heat-Reuse/calendar 
+
+All the calls are always here: '''https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz09#success'''
+
+Check here when are our next calls and what are they going to be about:
 https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing
 
-Here you have as well a google calendar with the next calls to download the invites: https://www.opencompute.org/projects/heat-reuse
-Subscribe here to get reminders and be up-to-date with our latest news: https://ocp-all.groups.io/g/OCP-CE-Heat-Reuse 
 
 ==Documents==
 
@@ -146,6 +156,11 @@ https://www.opencompute.org/documents/20230623-data-centers-heatreuse-101-3-2-do
 '''HEAT REUSE PROJECTS MAP'''
 
 https://www.google.com/maps/d/edit?hl=en&hl=en&mid=1bTp4Ugy7FGwfPadNlmfZpYwGY5Z5B7o&ll=28.87172622901383%2C-40.21607810348212&z=3
+
+
+'''POLICIES TO ACCELERATE DATA CENTER HEAT REUSE: ACHIEVING ECONOMIC AND CLIMATE CHANGE GOALS'''
+
+https://www.opencompute.org/documents/2024-02-22-ocp-heatreuse-wp-policies-vfinal-docx-2-pdf
 
 
 '''WHITE PAPER GUIDANCES FOR HEAT REUSE''' preliminary version (input and comments are welcome)
@@ -205,7 +220,6 @@ https://docs.google.com/document/d/1N0P8g1-nrhX4sNvbpcHIBIIsZhNg98A2/edit#
 
 ==Get Involved==
 :- [https://ocp-all.groups.io/g/OCP-DCF-Heat-Reuse Heat Reuse Mailing List]
-:- [https://ocp-all.groups.io/g/OCP-DCF DCF Mailing List]
 :- [https://www.opencompute.org/projects/data-center-facility/ OCP DCF Website]
 :- [http://opencompute.org/projects/projects-calendar/ OCP Projects Calendar]
 
@@ -229,7 +243,23 @@ https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz
 If there is a cancellation, we will try our best to cancel >24hrs before the meeting by the calendars above.
 
 ==Recordings from Past Calls==
-
+:- [https://www.youtube.com/watch?v=y8vr9zf92kI Jul 02, 2024]
+:- [https://www.youtube.com/watch?v=P8kpGYylZJY Jun 18, 2024]
+:- [https://www.youtube.com/watch?v=cWt-pJfM0SE Jun 13, 2024]
+:- [https://www.youtube.com/watch?v=RA71N8mKq-k Jun 06, 2024]
+:- [https://www.youtube.com/watch?v=yEjjwv1vCro Jun 04, 2024]
+:- [https://www.youtube.com/watch?v=ALLcp25jez0 May 21, 2024]
+:- [https://www.youtube.com/watch?v=RA9Wp_wIUdY May 09, 2024]
+:- [https://www.youtube.com/watch?v=Sq6v5kl-OIQ May 07, 2024]
+:- [https://www.youtube.com/watch?v=5Tfozkgv7ao May 02, 2024]
+:- [https://www.youtube.com/watch?v=6aQljR5h_j4 Apr 16, 2024]
+:- [https://www.youtube.com/watch?v=QSsYVhChI9o Apr 11, 2024]
+:- [https://www.youtube.com/watch?v=_SEGHxKqbFc Apr 04, 2024]
+:- [https://www.youtube.com/watch?v=QxlYSK3EP1s Apr 02, 2024]
+:- [https://www.youtube.com/watch?v=beo2dW0tQMM Mar 19, 2024]
+:- [https://www.youtube.com/watch?v=QmsSQpvmXtk Mar 14, 2024]
+:- [https://www.youtube.com/watch?v=rh2vYF5w_HE Mar 07, 2024]
+:- [https://www.youtube.com/watch?v=Qy-nkXG6rxQ Mar 05, 2024]
 :- [https://www.youtube.com/watch?v=cDdt7zwMnkc Feb 20, 2024]
 :- [https://www.youtube.com/watch?v=zsoHG7iSStw Feb 08, 2024]
 :- [https://www.youtube.com/watch?v=VPdtcV5lRu4 Feb 06, 2024]
