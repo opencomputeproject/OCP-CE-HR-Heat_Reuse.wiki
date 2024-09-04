@@ -2,55 +2,68 @@
 
 ==Welcome==
 
-Welcome to the OCP Heat Reuse Sub-Project. Efficient energy usage of data centers is a key global concern and tenant of Open Compute Project (OCP).
+Welcome to the OCP Heat Reuse Sub-Project Wiki. Efficient energy usage and sustainability are key global concerns and tenets of the Open Compute Project (OCP).
+ITE and data center design efficiency is just one factor in minimizing the carbon footprint associated with energy usage of a data center - use of renewable resources and reuse of its excess heat can have a positive impact as well.
 
-ITE and data center design efficiency is just one factor in minimizing the carbon footprint associated with energy usage of a data center - use of renewable resources and reuse of its waste energy can have a positive impact as well. 
+Almost 100% of the energy used in a processor turns into heat.
 
-Almost 100% of the energy used in a processor turns into heat. 
+Up until very recently this has been a liability and a challenge: an immense quantity of heat needed to be removed employing even more energy for it. With the proper design, data center cooling systems can be converted into a heat source and a heat management opportunity that in turn converts the heat from a liability to an asset.
 
-Up until very recently this has been a liability and a challenge, immense quantity of heat needed to be removed employing even more energy for it. With the proper design, data center cooling systems can be converted into a heat source and a heat management opportunity that in turn converts the heat from a liability to an asset. 
-
-The OCP Heat Reuse subgroup explores these challenges and opportunities. Its goal is to suggest solutions to allow easier implementations of technologies aimed at harnessing the heat and turn it into profit instead of a cost.
+The OCP Heat Reuse Subproject explores these challenges and opportunities. Its goal is to suggest solutions to allow easier implementations of technologies aimed at harnessing the heat and turn it into profit instead of a cost. During our journey we will study the field of the policies facilitating -or not- the usage of data centers’ excess heat around the globe; we will create guidance on designs leading to an easier implementation of heat reuse projects considering the needs of tomorrow and we will evaluate the profitability and the impacts of such an endeavor when applied to data centers.
 
 :This Project is open to the public and we welcome all those who would like to be involved.
 
 :Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-===Project Leadership===
+==Project Leadership==
+
+===Sub-project Leads===
+
+Main Sub-project Leads email address: [mailto:heatreuseleads@ocproject.net heatreuseleads@ocproject.net]
+:- [mailto:jaime.comella@aq-compute.com Jaime Comella] (AQ Compute)
+:- [mailto:bharath.ramakrishnan@ocproject.net Bharath Ramakrishnan] (Microsoft)
+
+===Project Leads===
+
+:- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (NVidia)
+:- [mailto:john.fernandes@ocproject.net John Fernandes] (Meta)
+:- [mailto:cosimo.pecchioli@ocproject.net Cosimo Pecchioli] (Castrol/BP)
 
 ===Incubation Committee Representative===
 
 :- [mailto:steve.mills@ocproject.net Steve Mills] (Meta)
 
-===Project Leads===
 
-:- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (NVidia)
-:- [mailto:john.fernandes@ocproject.net Jon Fernandes] (Meta)
-:- [mailto:cosimo.pecchioli@ocproject.net Cosimo Pecchioli] (Castrol/BP)
 
-====Sub-project Leads====
-Main Sub-project Leads email address: [mailto:heatreuseleads@ocproject.net heatreuseleads@ocproject.net]
-:- [mailto:jaime.comella@aq-compute.com Jaime Comella] (AQ Compute)
-:- [mailto:bharath.ramakrishnan@ocproject.net Bharath Ramakrishnan] (Microsoft)
 
-===Subproject structure===
+==Subproject structure==
 
-====MAIN SUBPROJECT CALL: Heat Reuse====
+===MAIN SUBPROJECT CALL: Heat Reuse===
 3rd Tuesday of the month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET 
 
 :Guest presentations
 
 :Discussion and presentation of the workstreams' results and future outcomes
 
-====WORKSTREAMS:====
 
-=====Reference Designs=====
+
+===WORKSTREAMS / AREAS OF WORK:===
+
+After a period of general discussions during our old biweekly calls, during June 2023 we decided to open workstreams to better organized our focused work along three main topics: designs, economics and policies. The first one is probably the field for which this subproject was mainly created for: to create guidance around the technical needs of a data center willing to materialize a heat reuse project. The second topic is meant to answer the first question that comes next: how much will all this cost? and how much can I save or even earn with this? Finally, the third topic, even being the less technical of all, remains essential to understand the regulatory environment, crucial for an intersectoral coupling, which is needed to materialize this kind of projects.
+
+More work is being conducted separate from the workstreams: 
+* heat reuse projects' data base + map: living documents unveiling heat reuse projects and their details around the globe. Maps and data base can be found under the [[Outcomes]] section further below. 
+* heat reuse readiness assessment: self-assessment built as a checklist using a spreadsheet to analyze the situation of a data center to realize a heat reuse project, showing optimum parameters to consider. Advanced beta version that you can find under the [[Outcomes]] section further below.
+* a comparative analysis of the impacts of heat reuse on data centers with different characteristics and in different locations: only in conceptual stage, a first draft will be shared during 2024.
+
+Other workstreams will see the light, but as for the rest, we will need support from the community. Is there any topic you believe we need a workstream for? Are you ready to lead it? Please join us and let's discuss.
+
+
+===Reference Designs===
 
 1st Thursday of the month:  8-9 AM PT // 11-12 AM ET // 5-6 PM CET. 
 
-latest version of the white paper -work in progress-: https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite=COWE-9AP#heading=h.gjdgxs 
-
-Work:
+=====Work:=====
  
 * How does a “heat recovery room” look like? 
 
@@ -60,7 +73,7 @@ Work:
 
 * In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design;
 
-Deliverables:
+=====Deliverables:=====
 
 * Reference tools (tools for equipment dimensioning);
 
@@ -68,19 +81,21 @@ Deliverables:
 
 * Drawings; 
 
+* latest version of the white paper -work in progress-: https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite=COWE-9AP#heading=h.gjdgxs 
 
-Expertise: MEP knowledge, in particular hydraulic systems and controls, technical drawing, technical dimensioning
+====Workstream Leads:====
+:- [mailto:david.sickinger@ocproject.net David Sickinger] (NREL)
+:- [mailto:mark.smith@ocproject.net Mark Smith] (AlfaLaval)
 
 
-=====Heat Reuse Economics=====
+===Heat Reuse Economics===
 
 2nd Thursday of the month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET.
 
 Old name: TCO Analysis. 
 New name: Heat Reuse economics, a cost-benefit analysis (TCO+earnings)
 
-
-Work: 
+=====Work:===== 
 
 * Define how much does a baseline heat reuse project cost. Boundary: the data center exchange room.
 
@@ -90,7 +105,7 @@ Work:
 
 * In a second stage, define different application scenarios (district heating, greenhouse, swimming pool…) as variables of the base design
 
-Deliverables:
+=====Deliverables:=====
 
 * model with the financials of heat reuse: 
 
@@ -100,74 +115,96 @@ Deliverables:
 
 * White paper with an analysis of the results
 
+====Workstream Leads:====
+:- [mailto:jack.kolar@ocproject.net Jack Kolar] (Dataquarium)
+:- [mailto:petter.terenius@ocproject.net Petter Terenius] (Uppsala University)
 
 
-Expertise: MEP knowledge, in particular hydraulic systems and controls, technical drawing, technical dimensioning
-
-(Necessary consideration of the results from other workstreams: Policies around heat reuse / Reference designs) 
-
-
-=====Policies around Heat Reuse=====
+===Policies around Heat Reuse===
 
 1st Tuesday of each month: 8-9 AM PT // 11-12 AM ET // 5-6 PM CET.
 
-Whitepaper published:  https://www.opencompute.org/documents/2024-02-22-ocp-heatreuse-wp-policies-vfinal-docx-2-pdf 
-
-Work: 
+=====Work:=====
 
 * identify barriers, needed actions and highlight sample policies around the globe for heat reuse in data centers
 
-Deliverables
+=====Deliverables:=====
 
-:Whitepaper:
+* Whitepaper: Policies to Accelerate Data Center Heat Reuse: Achieving Economic and Climate Change Goals
 
-* an introduction/summary which makes the case for reusing data center waste heat; 
+:-an introduction/summary which makes the case for reusing data center waste heat; 
 
-* a section which identifies key hurdles or barriers, general actions which governments can take, and 1-2 examples of good policies where they exist; and 
+:-a section which identifies key hurdles or barriers, general actions which governments can take, and 1-2 examples of good policies where they exist; and 
 
-* a final section on potential people or organizations to engage who are outside of the OCP with whom we might engage.  
+:-a final section on potential people or organizations to engage who are outside of the OCP with whom we might engage.  
 
+:-Whitepaper published:  https://www.opencompute.org/documents/2024-02-22-ocp-heatreuse-wp-policies-vfinal-docx-2-pdf 
 
-Expertise: Understanding of regulation bodies and how they are structured; the timelines; the language; the hierarchical levels
+* 2-pager for local authorities:
+
+:-guidance to help them untap opportunities by using excess heat of data centers planning to develop a project at their location: WIP https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sharing&ouid=118048834156548736709&rtpof=true&sd=true
+
+====Workstream Leads:====
+:- [mailto:david.gardiner@ocproject.net David Gardiner] (David Gardiner and Associates)
+:- [mailto:otto.vangeet@ocproject.net Otto Van Geet] (NREL)
 
 
 ==Calendar==
+'''Always 8-9 AM PT // 11-12 AM ET // 5-6 PM CET''':
+:<u>1st Tuesday of the month</u>: HR Policies call
+:<u>1st Thursday of the month</u>: HR Reference Designs call
+:<u>2nd Thursday of the month</u>: HR Economics call
+:<u>3rd Tuesday of the month</u>: General HR call
 
-:1st Tuesday of the month: HR Policies call
-:1st Thursday of the month: HR Reference Designs call
-:2nd Thursday of the month: HR Economics call
-:3rd Tuesday of the month: General HR call 
 
 [https://www.opencompute.org/projects/heat-reuse '''Here'''] are all the calls displayed in a Google Calendar, extracted regularly from https://ocp-all.groups.io/g/OCP-CE-Heat-Reuse/calendar 
 
-All the calls are always here: '''https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz09#success'''
+All the calls are <u>always</u> in this Zoom room: '''https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz09#success'''
 
-Check here when are our next calls and what are they going to be about:
+Check here what are the calls going to be about:
 https://docs.google.com/spreadsheets/d/1XJSZyONA3FZtDtCHIL85R6H3w9-jJvDVlfu3aRYKAJw/edit?usp=sharing
 
 
-==Documents==
+==Outcomes==
 
-'''HEAT REUSE 101 ARTICLE''' final version
+'''HEAT REUSE 101 ARTICLE''' published version
 
 https://www.opencompute.org/documents/20230623-data-centers-heatreuse-101-3-2-docx-pdf
 
 
-'''HEAT REUSE PROJECTS MAP'''
+<span style="color: blue">'''HEAT REUSE PROJECTS DATA BASE''' living document (please comment and share data)
 
-https://www.google.com/maps/d/edit?hl=en&hl=en&mid=1bTp4Ugy7FGwfPadNlmfZpYwGY5Z5B7o&ll=28.87172622901383%2C-40.21607810348212&z=3
+https://docs.google.com/spreadsheets/d/1gRrnOUJ5aFezjIpCKaRWPueONUJ04AGcIfxC1g1tOOc/edit?usp=sharing
 
 
-'''POLICIES TO ACCELERATE DATA CENTER HEAT REUSE: ACHIEVING ECONOMIC AND CLIMATE CHANGE GOALS'''
+'''HEAT REUSE PROJECTS MAP''' (the map is "fed" with the data base above)
+
+version1 https://www.google.com/maps/d/edit?hl=en&hl=en&mid=1bTp4Ugy7FGwfPadNlmfZpYwGY5Z5B7o&ll=28.87172622901383%2C-40.21607810348212&z=3
+
+version2 (WIP) https://www.google.com/maps/d/edit?mid=1Kg1uzBkziqOnifc07PIT7QmSRxkVZq0&ll=51.826252107707354%2C2.2928116848082354&z=5
+
+
+'''POLICIES TO ACCELERATE DATA CENTER HEAT REUSE: ACHIEVING ECONOMIC AND CLIMATE CHANGE GOALS''' published version
 
 https://www.opencompute.org/documents/2024-02-22-ocp-heatreuse-wp-policies-vfinal-docx-2-pdf
 
 
-'''WHITE PAPER GUIDANCES FOR HEAT REUSE''' preliminary version (input and comments are welcome)
+<span style="color: red">'''REFERENCE DESIGNS FOR DATA CENTER HEAT REUSE''' preliminary version (input and comments are welcome)
 
-https://docs.google.com/document/d/1N0P8g1-nrhX4sNvbpcHIBIIsZhNg98A2/edit#
+https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite=COWE-9AP#heading=h.gjdgxs
 
 
+<span style="color: red">'''HEAT REUSE READINESS ASSESSMENT''' preliminary version (input and comments are welcome)
+
+https://docs.google.com/spreadsheets/d/1LXm3NJJz8I55qtKHD9c3BSNOexWP2eqe/edit?gid=496217448#gid=496217448
+
+
+<span style="color: red">'''Why and How to embrace Data Center Heat Reuse Opportunities. Guidelines for Local Authorities''' preliminary version (input and comments are welcome until September 13th 2024)
+
+https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sharing&ouid=118048834156548736709&rtpof=true&sd=true
+
+
+==Third-party content==
 
 '''GUEST PRESENTATIONS'''
 (yyyy mm dd)
@@ -216,20 +253,37 @@ https://docs.google.com/document/d/1N0P8g1-nrhX4sNvbpcHIBIIsZhNg98A2/edit#
 
 2024 01 16 Microsoft - https://drive.google.com/file/d/1UXpsSDuVSX36_kyjmJZYshXOVapbGXo9/view?usp=sharing
 
+2024 07 16 Advanced Liquid Cooling Technologies - https://drive.google.com/file/d/1zeqAmAoN5dfXrSYjAJLTz6_yomz-u2KF/view?usp=share_link
+
+2024 07 16 Luminescent Power - https://drive.google.com/file/d/19LJXe1b71Drh8iwQ_dvZ9dwi6Cz6Da84/view?usp=sharing
+
 -----------------------------
+'''PAPERS / WHITEPAPERS / TOOLS'''
+
+''A material social view on data center waste heat: Novel uses and metrics''
+
+:Authors: Petter Terenius; Peter Garraghan; Richard Harper
+
+:https://www.frontiersin.org/journals/sustainability/articles/10.3389/frsus.2022.1008583/full
 
 ==Get Involved==
-:- [https://ocp-all.groups.io/g/OCP-DCF-Heat-Reuse Heat Reuse Mailing List]
-:- [https://www.opencompute.org/projects/data-center-facility/ OCP DCF Website]
-:- [http://opencompute.org/projects/projects-calendar/ OCP Projects Calendar]
+[https://ocp-all.groups.io/g/OCP-DCF-Heat-Reuse Heat Reuse Mailing List]
+
+[https://www.opencompute.org/projects/data-center-facility/ OCP DCF Website]
+
+[http://opencompute.org/projects/projects-calendar/ OCP Projects Calendar]
 
 ==Regular Project Calls==
 
-:- This subproject currently meets monthly Tuesdays at 0800 PT 1100 ET 1700 CET
-:- The different workstreams meet monthly:
-::- Reference Designs, monthly Thursdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 22nd of June 2023
-::- TCO Analysis, monthly Thursdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 29th of June 2023
-::- Policies around Heat Reuse, monthly Tuesdays 8-9 AM PT // 11-12 AM ET // 5-6 PM CET. First call the 27th of June 2023
+This subproject currently meets the 3rd Tuesday of each month, 8-9 AM PT // 11-12 AM ET // 5-6 PM CET
+
+The different workstreams meet monthly:
+* Reference Designs: 1st Thursday of the month, 8-9 AM PT // 11-12 AM ET // 5-6 PM CET
+* Economics: 2nd Thursday of the month, 8-9 AM PT // 11-12 AM ET // 5-6 PM CET
+* Policies around Heat Reuse: 1st Tuesday of the month, 8-9 AM PT // 11-12 AM ET // 5-6 PM CET
+
+
+Please download the invites from here: https://ocp-all.groups.io/login?r=https%3A%2F%2Focp-all.groups.io%2Fg%2FOCP-CE-Heat-Reuse%2Fcalendar
 
 
 Call-in info and source of truth @ http://opencompute.org/projects/projects-calendar/ <br> If there is ever a conflict between calendar invites, the OCP Project Calendar info on the website prevails.  This call is open to the public. <br>
@@ -243,6 +297,14 @@ https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz
 If there is a cancellation, we will try our best to cancel >24hrs before the meeting by the calendars above.
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=t0W6b2WL6qg Sep 03, 2024]
+:- [https://www.youtube.com/watch?v=T-1jMfIaoSA Aug 20, 2024]
+:- [https://www.youtube.com/watch?v=WTQqZ7rMCrQ Aug 08, 2024]
+:- [https://www.youtube.com/watch?v=onWx1PrVqlo Aug 06, 2024]
+:- [https://www.youtube.com/watch?v=7gBngrDoems Aug 01, 2024]
+:- [https://www.youtube.com/watch?v=6Tb7QYG4qjg Jul 18, 2024]
+:- [https://www.youtube.com/watch?v=hyYw9s4FBjw Jul 16, 2024]
+:- [https://www.youtube.com/watch?v=E7LpFK9vCGs Jul 11, 2024]
 :- [https://www.youtube.com/watch?v=y8vr9zf92kI Jul 02, 2024]
 :- [https://www.youtube.com/watch?v=P8kpGYylZJY Jun 18, 2024]
 :- [https://www.youtube.com/watch?v=cWt-pJfM0SE Jun 13, 2024]
