@@ -199,7 +199,7 @@ https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite
 https://docs.google.com/spreadsheets/d/1LXm3NJJz8I55qtKHD9c3BSNOexWP2eqe/edit?gid=496217448#gid=496217448
 
 
-<span style="color: red">'''Why and How to embrace Data Center Heat Reuse Opportunities. Guidelines for Local Authorities''' preliminary version (input and comments are welcome until September 13th 2024)
+<span style="color: red">'''Seizing Data Center Heat Reuse Opportunities. Guidelines for Local Authorities''' preliminary version (input and comments are welcome until September 13th 2024)
 
 https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sharing&ouid=118048834156548736709&rtpof=true&sd=true
 
@@ -257,6 +257,8 @@ https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sh
 
 2024 07 16 Luminescent Power - https://drive.google.com/file/d/19LJXe1b71Drh8iwQ_dvZ9dwi6Cz6Da84/view?usp=sharing
 
+2024 09 17 Intel + Submer - https://drive.google.com/file/d/1NUjjPFZeXQz2otk6ILESNHjyB2vd7BRL/view?usp=drivesdk
+
 -----------------------------
 '''PAPERS / WHITEPAPERS / TOOLS'''
 
@@ -297,6 +299,11 @@ https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz
 If there is a cancellation, we will try our best to cancel >24hrs before the meeting by the calendars above.
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=5rhYuDZ3dds Oct 03, 2024]
+:- [https://www.youtube.com/watch?v=BZ9BIjUlupU Sep 19, 2024]
+:- [https://www.youtube.com/watch?v=aZV9-WHzdi0 Sep 17, 2024]
+:- [https://www.youtube.com/watch?v=gMshmdbJYGM Sep 12, 2024]
+:- [https://www.youtube.com/watch?v=0WflL-Lx4IY Sep 05, 2024]
 :- [https://www.youtube.com/watch?v=t0W6b2WL6qg Sep 03, 2024]
 :- [https://www.youtube.com/watch?v=T-1jMfIaoSA Aug 20, 2024]
 :- [https://www.youtube.com/watch?v=WTQqZ7rMCrQ Aug 08, 2024]
