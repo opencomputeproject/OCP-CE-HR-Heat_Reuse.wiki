@@ -196,12 +196,21 @@ https://docs.google.com/document/d/1PKqoQAz1jXdtvrERQpjBd_UdDFc1aXHN/edit?invite
 
 <span style="color: red">'''HEAT REUSE READINESS ASSESSMENT''' preliminary version (input and comments are welcome)
 
-https://docs.google.com/spreadsheets/d/1LXm3NJJz8I55qtKHD9c3BSNOexWP2eqe/edit?gid=496217448#gid=496217448
+White paper (WIP): https://docs.google.com/document/d/1x3zJ_FWjt7k_yV7_j26Vc3jDcFiEZbmU/edit?usp=sharing&ouid=112799013903432962737&rtpof=true&sd=true 
+
+Spreadsheet: https://docs.google.com/spreadsheets/d/1LXm3NJJz8I55qtKHD9c3BSNOexWP2eqe/edit?gid=496217448#gid=496217448
 
 
-<span style="color: red">'''Seizing Data Center Heat Reuse Opportunities. Guidelines for Local Authorities''' preliminary version (input and comments are welcome until September 13th 2024)
-
+<span style="color: red">'''Seizing Data Center Heat Reuse Opportunities. Guidelines for Local Authorities''' preliminary version
+ 
 https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sharing&ouid=118048834156548736709&rtpof=true&sd=true
+
+
+<span style="color: red">'''HEAT REUSE ECONOMICS TOOL''' preliminary version
+
+https://github.com/opencomputeproject/OCP-CE-HR-Economics-Tool
+
+White paper (work in progress): https://docs.google.com/document/d/1wn5XZeCfSrP6aqQMRjv3IQPkS1A-xVzj/edit?usp=share_link&ouid=112799013903432962737&rtpof=true&sd=true
 
 
 ==Third-party content==
@@ -259,6 +268,9 @@ https://docs.google.com/document/d/1L9qqu7NBHMtEnaSzbXAnpsrkTHyr5Uxt/edit?usp=sh
 
 2024 09 17 Intel + Submer - https://drive.google.com/file/d/1NUjjPFZeXQz2otk6ILESNHjyB2vd7BRL/view?usp=drivesdk
 
+2024 12 17 Equinix -
+https://drive.google.com/file/d/1rxRpK67Ml4hiLzWYj963YkcV98FfnJMe/view?usp=sharing
+
 -----------------------------
 '''PAPERS / WHITEPAPERS / TOOLS'''
 
@@ -299,6 +311,16 @@ https://opencompute-org.zoom.us/j/87427111429?pwd=Mkc5QVFNSWF4SE00enlYdnhvRElxdz
 If there is a cancellation, we will try our best to cancel >24hrs before the meeting by the calendars above.
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=HHQCG8Is8Ao Jan 09, 2025]
+:- [https://www.youtube.com/watch?v=Mj6cUq266QU Jan 07, 2025]
+:- [https://www.youtube.com/watch?v=AqJz34E3F-0 Dec 17, 2024]
+:- [https://www.youtube.com/watch?v=nzX5IRzxqTs Dec 12, 2024]
+:- [https://www.youtube.com/watch?v=5EOvGPeWr3Y Dec 05, 2024]
+:- [https://www.youtube.com/watch?v=Xd71AmCwbg0 Dec 03, 2024]
+:- [https://www.youtube.com/watch?v=Fb8fugO17GU Nov 19, 2024]
+:- [https://www.youtube.com/watch?v=h2IklVWjawE Nov 14, 2024]
+:- [https://www.youtube.com/watch?v=a2OVBEg_Lpc Nov 07, 2024]
+:- [https://www.youtube.com/watch?v=4BrgjZA3sfQ Nov 05, 2024]
 :- [https://www.youtube.com/watch?v=5rhYuDZ3dds Oct 03, 2024]
 :- [https://www.youtube.com/watch?v=BZ9BIjUlupU Sep 19, 2024]
 :- [https://www.youtube.com/watch?v=aZV9-WHzdi0 Sep 17, 2024]
